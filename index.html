@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My E-commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My E-commerce Store</h1>
+    <nav>
+      <ul id="categories"></ul>
+      <a href="cart.html" id="cart-link">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+  
+  <main>
+    
+    <section class="filters">
+      <label>Filter by Price:</label>
+      <input type="number" id="minPrice" placeholder="Min Price">
+      <input type="number" id="maxPrice" placeholder="Max Price">
+      <button id="applyFilter">Apply</button>
+    </section>
+
+    <section id="productList" class="product-grid"></section>
+
+    
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
